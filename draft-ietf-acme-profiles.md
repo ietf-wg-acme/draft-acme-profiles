@@ -121,7 +121,7 @@ The server MUST reject any newOrder request that specifies a profile that is inc
 
 If the server rejects a newOrder request due to the requested profile, the server MUST respond with a problem document of type "invalidProfile" (see Section 6.3).
 
-If the server accepts the request, the server responds with an Order object including the selected profile. An example of successful response is shown below:
+If the server accepts the request, the server responds with an Order object including the selected profile. For example:
 
 ~~~ text
 HTTP/1.1 201 Created
