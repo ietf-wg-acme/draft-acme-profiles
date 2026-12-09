@@ -93,7 +93,7 @@ In order to convey information about the profile associated with an Order, a new
 
 `profile` (string, optional): A string that uniquely identifies the profile which will be used to affect issuance of the certificate requested by this Order.
 
-To select a profile, the client includes the desired profile name in the `profile` field of the Order object they supply to the newOrder request. An example is depicted hereafter:
+To select a profile, the client includes the desired profile name in the `profile` field of the Order object they supply to the newOrder request. For example:
 
 ~~~ text
 POST /acme/new-order HTTP/1.1
