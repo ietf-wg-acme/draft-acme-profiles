@@ -53,7 +53,7 @@ This document provides a mechanism for ACME servers to advertise what certificat
 
 {::boilerplate bcp14-tagged}
 
-The document uses the terms defined in {{Section 3 of !RFC8555}}.
+This document uses the terms defined in {{Section 3 of !RFC8555}}.
 
 # Extensions to the Directory Resource
 
