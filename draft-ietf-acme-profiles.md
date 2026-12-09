@@ -155,7 +155,7 @@ Additionally, by moving profile selection out of the finalize CSR and into the O
 
 ## ACME Directory Metadata Fields
 
-IANA is requested o add the following entry to the "ACME Directory Metadata Fields" registry within the "Automated Certificate Management Environment (ACME) Protocol" registry group at <https://www.iana.org/assignments/acme>:
+IANA is requested to add the following entry to the "ACME Directory Metadata Fields" registry within the "Automated Certificate Management Environment (ACME) Protocol" registry group at <https://www.iana.org/assignments/acme>:
 
 Field Name  | Field Type | Reference
 ------------|------------|-----------
